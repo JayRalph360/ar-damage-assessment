@@ -1,7 +1,5 @@
 # AR-Based Real-Time Infrastructure Damage Assessment System
 
-Capstone implementation for **Jerry Neequaye Kotey (ADS23A00008Y)**, ASDASS, Accra Institute of Technology.
-
 A mobile web application that uses the phone camera to detect infrastructure damage in real time
 (**crack, corrosion, deformation, surface damage**), draws the results as an **AR overlay** on the live view,
 and records each assessment in an inspection record with a downloadable **PDF report**.
